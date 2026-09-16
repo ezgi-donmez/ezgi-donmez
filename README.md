@@ -12,33 +12,6 @@ I enjoy building data science projects that combine analytical thinking, busines
 * Experienced in Python, SQL, data visualization, databases, and operational analytics
 * Open to data science, machine learning, and analytics roles 
 
-## Featured Projects & Research
-
-### Conference Paper: Industry 5.0 Transformation in Aviation
-
-Co-authored a conference paper titled **"Mapping and Ranking Capability Requirements for Industry 5.0 Transformation in the Aviation Industry"**, focusing on digital transformation, capability requirements, and transformation center models in the aviation sector.
-
-**Key topics:** Industry 5.0, digital transformation, aviation industry, capability mapping, research analysis
-
-### [Profit-Optimal Flight Planning](https://github.com/ezgi-donmez/Profit-Optimal-Flight-Planning)
-
-Airline route profitability and optimization project focused on route-frequency planning and decision support.
-
-**Key topics:** MILP optimization, airline analytics, profitability analysis, mathematical modeling
-
-### [Real Estate Price Prediction](https://github.com/ezgi-donmez/Real-Estate-Price-Prediction)
-
-Machine learning project for predicting real estate prices using regression models and structured real estate data.
-
-**Key topics:** Regression, feature engineering, model evaluation, error analysis
-
-### [Customer Churn Prediction](https://github.com/ezgi-donmez/Customer-Churn-Prediction)
-
-Classification project focused on predicting customer churn and interpreting business-oriented insights from model results.
-
-**Key topics:** Classification, customer analytics, feature importance, supervised learning
-
-
 ## Tech Stack
 
 **Programming & Data Analysis**
