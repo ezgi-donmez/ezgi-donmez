@@ -38,12 +38,6 @@ Classification project focused on predicting customer churn and interpreting bus
 
 **Key topics:** Classification, customer analytics, feature importance, supervised learning
 
-### [Time-Capacitated Vehicle Routing Problem](https://github.com/ezgi-donmez/Time-Capacitated-Vehicle-Routing-Problem)
-
-Senior design project developed with Arute Solutions, focused on assigning customers to vehicle routes under time constraints.
-
-**Key topics:** Vehicle routing, clustering, Haversine distance, Lin-Kernighan heuristic, Gurobi, operational optimization
-
 
 ## Tech Stack
 
