@@ -9,7 +9,7 @@ I enjoy building data science projects that combine analytical thinking, busines
 * M.Sc. in Data Science at Özyeğin University
 * B.Sc. in Industrial Engineering at Özyeğin University
 * Interested in machine learning, predictive analytics, optimization, and business-oriented data science
-* Experienced in Python, SQL, data visualization, databases, and operational analytics
+* Experienced in Python, SQL, data visualization, and operational analytics
 * Open to data science, machine learning, and analytics roles 
 
 ## Tech Stack
